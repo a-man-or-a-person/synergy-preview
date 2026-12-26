@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /view.html
+Sitemap: https://sinergyoil.ru/sitemap.xml
